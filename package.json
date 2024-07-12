@@ -4,8 +4,8 @@
   "description": "Google Clone",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js",
+    "dev": "node init && nodemon src/server.js",
+    "start": "node init && node src/server.js",
     "migrate": "npx sequelize-cli db:migrate",
     "rollback": "npx sequelize-cli db:migrate:undo",
     "rollback:all": "npx sequelize-cli db:migrate:undo:all",
